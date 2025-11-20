@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K-POP 소개</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+
+        h1 {
+            font-size: 3.5em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            animation: fadeInDown 1s ease;
+        }
+
+        .subtitle {
+            font-size: 1.3em;
+            opacity: 0.95;
+            animation: fadeInUp 1s ease;
+        }
+
+        .content {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            margin: 30px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            color: #667eea;
+            font-size: 2em;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #764ba2;
+            font-size: 1.5em;
+            margin: 25px 0 15px 0;
+        }
+
+        p {
+            margin-bottom: 15px;
+            font-size: 1.1em;
+            text-align: justify;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .feature-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .feature-card h3 {
+            color: white;
+            margin-top: 0;
+            border-bottom: 2px solid rgba(255,255,255,0.3);
+            padding-bottom: 10px;
+        }
+
+        .artists {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .artist-tag {
+            background: #667eea;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+
+        .artist-tag:hover {
+            background: #764ba2;
+            transform: scale(1.05);
+        }
+
+        ul {
+            margin-left: 30px;
+            margin-bottom: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: white;
+            font-size: 1.1em;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5em;
+            }
+            
+            .content {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎵 K-POP 🎵</h1>
+            <p class="subtitle">한국 대중음악의 글로벌 현상</p>
+        </header>
+
+        <div class="content">
+            <h2>K-POP이란?</h2>
+            <p>
+                K-POP(Korean Pop)은 한국의 대중음악을 의미하며, 1990년대 후반부터 시작되어 
+                2010년대 이후 전 세계적으로 큰 인기를 얻고 있는 음악 장르입니다. 
+                댄스, 팝, 힙합, R&B 등 다양한 장르를 융합한 독특한 스타일과 
+                화려한 퍼포먼스, 세련된 비주얼이 특징입니다.
+            </p>
+        </div>
+
+        <div class="content">
+            <h2>주요 특징</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <h3>🎤 강력한 퍼포먼스</h3>
+                    <p>정교한 안무와 동기화된 그룹 퍼포먼스가 K-POP의 핵심 요소입니다.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🎨 비주얼 컨셉</h3>
+                    <p>앨범마다 독특한 컨셉과 스토리텔링으로 시각적 즐거움을 제공합니다.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🌍 글로벌 팬덤</h3>
+                    <p>전 세계 팬들과의 활발한 소통과 다양한 언어로 제작된 콘텐츠를 제공합니다.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🎵 장르 융합</h3>
+                    <p>팝, 힙합, EDM, 록 등 다양한 음악 장르를 자유롭게 혼합합니다.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="content">
+            <h2>인기 아티스트</h2>
+            <p>K-POP은 수많은 뛰어난 아티스트들을 배출했습니다:</p>
+            <div class="artists">
+                <span class="artist-tag">BTS</span>
+                <span class="artist-tag">BLACKPINK</span>
+                <span class="artist-tag">NewJeans</span>
+                <span class="artist-tag">IVE</span>
+                <span class="artist-tag">aespa</span>
+                <span class="artist-tag">Stray Kids</span>
+                <span class="artist-tag">TWICE</span>
+                <span class="artist-tag">SEVENTEEN</span>
+                <span class="artist-tag">LE SSERAFIM</span>
+                <span class="artist-tag">(G)I-DLE</span>
+            </div>
+        </div>
+
+        <div class="content">
+            <h2>음악 스타일</h2>
+            <h3>다양한 장르의 융합</h3>
+            <ul>
+                <li><strong>댄스 팝:</strong> 신나는 비트와 기억에 남는 후렴구</li>
+                <li><strong>힙합:</strong> 강렬한 랩과 비트</li>
+                <li><strong>R&B:</strong> 감성적인 멜로디와 보컬</li>
+                <li><strong>EDM:</strong> 전자음악 요소의 적극적 활용</li>
+                <li><strong>발라드:</strong> 감성적인 가사와 멜로디</li>
+            </ul>
+        </div>
+
+        <div class="content">
+            <h2>글로벌 영향력</h2>
+            <p>
+                K-POP은 단순한 음악 장르를 넘어 한국 문화 전반을 세계에 알리는 
+                중요한 문화 콘텐츠가 되었습니다. 빌보드 차트 진입, 그래미 어워드 수상, 
+                전 세계 투어 등으로 그 영향력을 증명하고 있으며, 
+                K-드라마, K-뷰티, K-푸드 등 다른 한국 문화 콘텐츠와 함께 
+                '한류(Korean Wave)'를 이끌고 있습니다.
+            </p>
+        </div>
+
+        <footer>
+            <p>K-POP으로 전 세계를 하나로 만듭니다! 🌟</p>
+        </footer>
+    </div>
+</body>
+</html>
+
